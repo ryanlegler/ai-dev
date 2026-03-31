@@ -50,19 +50,19 @@ export default function Home() {
         </button>
       </form>
 
-      <div className="space-y-2">
-        {messages === undefined ? (
-          <p className="text-muted-foreground">Loading...</p>
-        ) : messages.length === 0 ? (
-          <p className="text-muted-foreground">No messages yet. Send one!</p>
-        ) : (
-          messages.map((msg) => (
-            <div key={msg._id} className="p-3 border border-border rounded-md">
+      {messages === undefined ? (
+        <p className="text-muted-foreground">Loading...</p>
+      ) : messages.length === 0 ? (
+        <p className="text-muted-foreground">No messages yet. Send one!</p>
+      ) : (
+        <ul className="space-y-2 list-none p-0">
+          {messages.map((msg) => (
+            <li key={msg._id} className="p-3 border border-border rounded-md">
               <span className="font-medium">{msg.author}:</span> {msg.text}
-            </div>
-          ))
-        )}
-      </div>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   );
 }
