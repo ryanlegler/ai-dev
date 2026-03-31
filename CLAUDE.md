@@ -15,17 +15,17 @@
 
 All commands go through `vp`. Never use pnpm/npm/npx directly.
 
-| Command | Purpose |
-|---------|---------|
-| `vp install` | Install dependencies |
-| `vp dev` | Dev server |
-| `vp check` | Format + lint + typecheck |
-| `vp test` | Run tests |
-| `vp build` | Production build |
-| `vp preview` | Preview production build |
-| `vp add <pkg>` | Add a dependency |
-| `vp remove <pkg>` | Remove a dependency |
-| `vp dlx <cmd>` | Run a one-off binary (replaces npx) |
+| Command           | Purpose                             |
+| ----------------- | ----------------------------------- |
+| `vp install`      | Install dependencies                |
+| `vp dev`          | Dev server                          |
+| `vp check`        | Format + lint + typecheck           |
+| `vp test`         | Run tests                           |
+| `vp build`        | Production build                    |
+| `vp preview`      | Preview production build            |
+| `vp add <pkg>`    | Add a dependency                    |
+| `vp remove <pkg>` | Remove a dependency                 |
+| `vp dlx <cmd>`    | Run a one-off binary (replaces npx) |
 
 Run `vp help` or `vp <command> --help` for more.
 
@@ -48,7 +48,7 @@ Run `vp help` or `vp <command> --help` for more.
 ```yaml
 - uses: voidzero-dev/setup-vp@v1
   with:
-    cache: true
+      cache: true
 - run: vp check
 - run: vp test
 ```
@@ -59,5 +59,18 @@ Run `vp help` or `vp <command> --help` for more.
 - Run `vp check` and `vp test` to validate changes
 
 <!-- convex-ai-start -->
+
 This project uses Convex. When working on Convex code, read `convex/_generated/ai/guidelines.md` first.
+
 <!-- convex-ai-end -->
+
+THIS IS A TEST
+THIS IS ANOTHER PART OF THE TEST
+THIS IS A TEST
+THIS IS ANOTHER PART OF THE TEST
+THIS IS A TEST
+THIS IS ANOTHER PART OF THE TEST
+THIS IS A TEST
+THIS IS ANOTHER PART OF THE TEST
+THIS IS A TEST
+THIS IS ANOTHER PART OF THE TEST
